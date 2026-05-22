@@ -1,0 +1,7 @@
+{
+  "name": "@is-bee/chinese-translation",
+  "version": "0.1.0",
+  "description": "TIDAL Luna 简体中文汉化插件",
+  "main": "src/index.ts",
+  "license": "MIT"
+}
